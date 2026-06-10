@@ -1,0 +1,21 @@
+# Dataset (too large, do not upload)
+data/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+checkpoints/*.pt
